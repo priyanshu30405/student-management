@@ -1,0 +1,23 @@
+# Node
+Frontend/student-mngmnt-ui/node_modules/
+Frontend/student-mngmnt-ui/npm-debug.log*
+Frontend/student-mngmnt-ui/yarn-error.log*
+Frontend/student-mngmnt-ui/pnpm-debug.log*
+
+# Build outputs
+Frontend/student-mngmnt-ui/dist/
+
+# Env files
+Frontend/student-mngmnt-ui/.env
+Frontend/student-mngmnt-ui/.env.local
+Frontend/student-mngmnt-ui/.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+
